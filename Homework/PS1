@@ -1,1 +1,5 @@
+[Workspace loaded from C:/Users/rchandra/Desktop/Schoolwork/Fall 2025/Machine Learning and Data Science/ML_better/Homework/.RData]
 
+> library(haven)
+> PS1_Progresa <- read_dta("C:/Users/rchandra/Desktop/Schoolwork/Winter 2026/Advanced Econometrics/Homework/HW1_Data/PS1_Progresa.dta")
+> View(PS1_Progresa)
